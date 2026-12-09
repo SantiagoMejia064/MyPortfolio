@@ -2,12 +2,79 @@ main.project-detail {
     color: var(--text-primary);
 }
 
+.project-detail-game .project-detail-cover img,
+.project-detail-game .project-gallery-item img {
+    aspect-ratio: auto;
+    height: auto;
+    object-fit: contain;
+}
+
+.project-detail-game .project-detail-hero-content {
+    min-width: 0;
+}
+
+.project-detail-game .project-detail-hero h1 {
+    font-size: clamp(2.4rem, 5vw, 5rem);
+    overflow-wrap: anywhere;
+}
+
 .project-detail-toolbar {
     padding: 24px 25px 0;
 }
 
 .project-detail-toolbar .project-nav-link {
     display: inline-block;
+}
+
+.project-play-link {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 56px;
+    max-width: 100%;
+    margin-top: 8px;
+    padding: 16px 36px;
+    border: 1px solid var(--primary-hover);
+    border-radius: 16px;
+    background: linear-gradient(135deg, var(--primary-transparent), var(--primary));
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    box-shadow: 0 0 22px var(--primary-transparent),
+        inset 0 1px 0 color-mix(in srgb, var(--white) 25%, transparent);
+    color: var(--white);
+    font-family: "Stack Sans Notch", sans-serif;
+    font-size: 1.15rem;
+    font-weight: 700;
+    text-align: center;
+    text-decoration: none;
+    transition: box-shadow .25s ease, transform .25s ease, border-color .25s ease;
+}
+
+.project-play-link:is(:hover, :focus-visible) {
+    border-color: var(--white);
+    box-shadow: 0 0 32px var(--primary-transparent),
+        inset 0 0 18px var(--primary-hover);
+    color: var(--white);
+    transform: translateY(-2px);
+}
+
+.project-play-link:focus-visible {
+    outline: 2px solid var(--primary-hover);
+    outline-offset: 5px;
+}
+
+.project-play-link:active {
+    transform: translateY(0);
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .project-play-link {
+        transition: none;
+    }
+
+    .project-play-link:is(:hover, :focus-visible) {
+        transform: none;
+    }
 }
 
 .project-detail-hero {
@@ -231,6 +298,10 @@ main.project-detail {
 }
 
 @media (max-width: 576px) {
+
+    .project-play-link {
+        width: 100%;
+    }
 
     .project-detail-hero,
     .project-detail-toolbar,

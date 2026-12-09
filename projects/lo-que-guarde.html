@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Detalle del proyecto Lo que guardé de Santiago Mejía Suárez." />
+  <title>Lo que guardé | Santiago Mejía Suárez</title>
+  <link rel="icon" type="image/png" href="../assets/images/icons/SLogo.png" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous" />
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+    crossorigin="anonymous"></script>
+  <link rel="stylesheet" href="../src/css/reset.css" />
+  <link rel="stylesheet" href="../src/css/variables.css" />
+  <link rel="stylesheet" href="../src/css/globals.css" />
+  <link rel="stylesheet" href="../src/css/main.css" />
+  <link rel="stylesheet" href="../src/css/project-detail.css" />
+  <link rel="stylesheet" href="../src/css/project-gallery.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Stack+Sans+Notch:wght@200..700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet" />
+</head>
+
+<body class="project-detail-game">
+  <header>
+    <nav>
+      <div class="header-nav-container">
+        <div class="header-logo">
+          <a href="../index.html#hero">
+            <img src="../assets/images/icons/myLogoLight.png" alt="Logo de Santiago Mejía Suárez" />
+          </a>
+        </div>
+
+        <ul class="header-nav-links site-nav-links" id="header-nav-links">
+          <li><a href="../index.html#hero" data-section="header" data-value="hero">Inicio</a></li>
+          <li><a href="../index.html#projects" data-section="header" data-value="featuredProjects">Destacados</a></li>
+          <li><a href="../index.html#about" data-section="header" data-value="about">Sobre Mí</a></li>
+          <li><a href="../index.html#skills" data-section="header" data-value="skills">Habilidades</a></li>
+          <li><a href="../index.html#contact" data-section="header" data-value="contact">Contacto</a></li>
+          <li><a class="header-projects-link" href="../my-projects.html" data-section="catalog"
+              data-value="allProjects">Todos los proyectos</a></li>
+          <li class="header-mobile-social-link"><a href="https://www.linkedin.com/in/santiago-mejiasuarez/"
+              target="_blank" rel="noopener noreferrer" data-section="header" data-value="linkedin">LinkedIn</a></li>
+          <li class="header-mobile-social-link"><a href="https://github.com/SantiagoMejia064" target="_blank"
+              rel="noopener noreferrer" data-section="header" data-value="github">GitHub</a></li>
+        </ul>
+
+        <ul class="header-social-links">
+          <li><a href="https://www.linkedin.com/in/santiago-mejiasuarez/" target="_blank" rel="noopener noreferrer"
+              data-section="header" data-value="linkedin">LinkedIn</a></li>
+          <li><a href="https://github.com/SantiagoMejia064" target="_blank" rel="noopener noreferrer"
+              data-section="header" data-value="github">GitHub</a></li>
+        </ul>
+        <div class="languages">
+          <button type="button" class="langbtn" data-language="es" aria-pressed="true" aria-label="Español" lang="es">
+            <img src="../assets/images/icons/flag-es.png" alt="" width="80" height="53" />
+          </button>
+          <button type="button" class="langbtn" data-language="en" aria-pressed="false" aria-label="English" lang="en">
+            <img src="../assets/images/icons/flag-us.png" alt="" width="80" height="42" />
+          </button>
+        </div>
+        <div class="dropdown">
+          <a class="btn btn-primary dropdown-toggle" href="../index.html#" role="button" data-bs-toggle="dropdown"
+            aria-expanded="false">
+            <img src="../assets/images/icons/documentoIcono.png" alt="Documento" />
+            <span data-section="header" data-value="cv">CV</span>
+          </a>
+
+          <ul class="dropdown-menu">
+            <li>
+              <a class="dropdown-item" href="../assets/documents/CV_Santiago_Mejia_es.pdf"
+                download="CV_Santiago_Mejia_es.pdf" data-section="header" data-value="spanishCv">CV en
+                español</a>
+            </li>
+            <li>
+              <a class="dropdown-item" href="../assets/documents/CV_Santiago_Mejia_EN.pdf"
+                download="CV_Santiago_Mejia_EN.pdf" data-section="header" data-value="englishCv">English CV</a>
+            </li>
+          </ul>
+
+        </div>
+        <button class="menu-btn" id="menu-btn" type="button" aria-controls="header-nav-links" aria-expanded="false"
+          aria-label="Menú / Menu">☰</button>
+      </div>
+    </nav>
+  </header>
+
+  <main class="project-detail">
+    <div class="project-detail-toolbar">
+      <a class="project-nav-link" href="../my-projects.html" data-section="catalog" data-value="allProjects">Todos los proyectos</a>
+    </div>
+    <section class="project-detail-hero">
+      <div class="project-detail-hero-content">
+        <span class="project-eyebrow" data-section="loQueGuardePage" data-value="eyebrow">Cali Game Jam #4</span>
+        <h1 data-section="loQueGuardePage" data-value="title">Lo que guardé</h1>
+        <p data-section="loQueGuardePage" data-value="summary">Aventura narrativa 2.5D en la que un robot de mantenimiento explora una nave espacial y reconstruye sus recuerdos mediante puzles y pistas.</p>
+        <div class="project-detail-meta">
+          <span class="project-pill" data-section="loQueGuardePage" data-value="year">2026</span>
+          <span class="project-pill" data-section="loQueGuardePage" data-value="role">Desarrollador de gameplay y puzles</span>
+          <span class="project-pill" data-section="loQueGuardePage" data-value="status">Publicado</span>
+          <span class="project-pill" data-section="loQueGuardePage" data-value="duration">Cinco días</span>
+        </div>
+        <div>
+          <a class="project-play-link" href="https://norduss.itch.io/lo-que-guarde" target="_blank"
+            rel="noopener noreferrer" data-section="projectCommon" data-value="playOnItch">Jugar en itch.io</a>
+        </div>
+      </div>
+      <div class="project-detail-cover">
+        <img src="../assets/images/projects/lo-que-guarde/cover.png" alt="Portada de Lo que guardé" />
+      </div>
+    </section>
+    <section class="project-detail-section">
+      <div class="project-detail-inner project-detail-grid">
+      <article class="project-card">
+        <span class="project-section-label" data-section="projectCommon" data-value="overview">Descripción general</span>
+        <h2 data-section="loQueGuardePage" data-value="overviewTitle">Reconstruir los recuerdos de Siete</h2>
+        <p data-section="loQueGuardePage" data-value="overviewText">Lo que guardé sigue la historia de Siete, un robot de mantenimiento que despierta sin recuerdos después de haber sido formateado. A través de la exploración, la limpieza de superficies, la resolución de puzles y la recopilación de notas, el jugador debe reconstruir los acontecimientos ocurridos dentro de una nave espacial dedicada a recolectar semillas. El proyecto combina narrativa ambiental, interacción con objetos y resolución de desafíos.</p>
+      </article>
+      <article class="project-card">
+        <span class="project-section-label" data-section="projectCommon" data-value="role">Mi rol</span>
+        <h2 data-section="loQueGuardePage" data-value="roleTitle">Bodega fría y sistema de cuaderno</h2>
+        <p data-section="loQueGuardePage" data-value="roleText">Me encargué principalmente del diseño e implementación de la Bodega fría y del desarrollo del sistema compartido del cuaderno, conectando las mecánicas de interacción con la progresión narrativa.</p>
+      </article>
+    </div>
+    </section>
+    <section class="project-detail-section">
+      <div class="project-detail-inner">
+      <h2 data-section="projectCommon" data-value="technologies">Tecnologías utilizadas</h2>
+      <div class="project-tech-list">
+        <span class="project-tech-badge">Unity</span>
+        <span class="project-tech-badge">C#</span>
+      </div>
+    </div>
+    </section>
+    <section class="project-detail-section">
+      <div class="project-detail-inner project-detail-grid">
+      <article class="project-card">
+        <h2 data-section="projectCommon" data-value="contributions">Contribuciones principales</h2>
+          <ul class="project-list">
+            <li data-section="loQueGuardePage" data-value="contribution1">Diseño e implementación de la Bodega fría.</li>
+            <li data-section="loQueGuardePage" data-value="contribution2">Desarrollo del puzle de bandejas y teclado.</li>
+            <li data-section="loQueGuardePage" data-value="contribution3">Integración de mecánicas de limpieza para revelar pistas.</li>
+            <li data-section="loQueGuardePage" data-value="contribution4">Desarrollo del sistema de cuaderno y consulta de notas.</li>
+            <li data-section="loQueGuardePage" data-value="contribution5">Implementación de sellos asociados al progreso del jugador.</li>
+            <li data-section="loQueGuardePage" data-value="contribution6">Colaboración en la integración general del videojuego.</li>
+          </ul>
+      </article>
+      <article class="project-card">
+        <h2 data-section="projectCommon" data-value="results">Resultados y aprendizajes</h2>
+          <ul class="project-list">
+            <li data-section="loQueGuardePage" data-value="result1">Diseño de puzles ambientales.</li>
+            <li data-section="loQueGuardePage" data-value="result2">Integración de interfaces con sistemas narrativos.</li>
+            <li data-section="loQueGuardePage" data-value="result3">Desarrollo de mecánicas de interacción.</li>
+            <li data-section="loQueGuardePage" data-value="result4">Producción colaborativa de un videojuego en cinco días.</li>
+          </ul>
+      </article>
+    </div>
+    </section>
+    <section class="project-detail-section">
+      <div class="project-detail-inner">
+      <h2 data-section="projectCommon" data-value="gallery">Galería</h2>
+      <div class="project-gallery-grid">
+          <div class="project-gallery-item">
+            <img src="../assets/images/projects/lo-que-guarde/LOQUEGUARDE_1.png" alt="" loading="lazy" decoding="async" />
+            <span data-section="loQueGuardePage" data-value="gallery1">Captura 1 de Lo que guardé</span>
+      </div>
+          <div class="project-gallery-item">
+            <img src="../assets/images/projects/lo-que-guarde/LOQUEGUARDE_2.png" alt="" loading="lazy" decoding="async" />
+            <span data-section="loQueGuardePage" data-value="gallery2">Captura 2 de Lo que guardé</span>
+      </div>
+          <div class="project-gallery-item">
+            <img src="../assets/images/projects/lo-que-guarde/LOQUEGUARDE_3.png" alt="" loading="lazy" decoding="async" />
+            <span data-section="loQueGuardePage" data-value="gallery3">Captura 3 de Lo que guardé</span>
+      </div>
+      </div>
+    </div>
+    </section>
+    <nav class="project-navigation">
+      <a class="project-nav-link" href="./caedo-regnum.html" data-section="projectCommon" data-value="previousProject">Proyecto anterior</a>
+      <a class="project-nav-link" href="../my-projects.html" data-section="catalog" data-value="allProjects">Todos los proyectos</a>
+      <a class="project-nav-link" href="./too-drunk-to-buy-chicken.html" data-section="projectCommon" data-value="nextProject">Siguiente proyecto</a>
+    </nav>
+  </main>
+
+  <script src="../src/js/bootstrap-init.js"></script>
+  <script src="../src/js/main.js"></script>
+  <script src="../src/js/project-gallery.js"></script>
+</body>
+
+</html>

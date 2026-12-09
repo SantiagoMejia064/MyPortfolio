@@ -58,5 +58,67 @@
         "technologies": ["Blender", "Substance 3D Painter", "Cycles", "PBR"],
         "image": "./assets/images/projects/Objeto_realista/General-1.jpg",
         "href": "./projects/pc-gamer.html"
+    },
+    {
+        "id": "caedo-regnum",
+        "translationKey": "caedoRegnumPage",
+        "year": 2026,
+        "order": 2,
+        "categories": [
+            "games"
+        ],
+        "technologies": [
+            "Unity",
+            "C#",
+            "Animator Controller",
+            "Animation Events",
+            "NavMesh",
+            "Shader Graph"
+        ],
+        "image": "./assets/images/projects/caedo-regnum/cover.png",
+        "href": "./projects/caedo-regnum.html"
+    },
+    {
+        "id": "lo-que-guarde",
+        "translationKey": "loQueGuardePage",
+        "year": 2026,
+        "order": 3,
+        "categories": [
+            "games"
+        ],
+        "technologies": [
+            "Unity",
+            "C#"
+        ],
+        "image": "./assets/images/projects/lo-que-guarde/cover.png",
+        "href": "./projects/lo-que-guarde.html"
+    },
+    {
+        "id": "too-drunk-to-buy-chicken",
+        "translationKey": "tooDrunkPage",
+        "year": 2026,
+        "order": 4,
+        "categories": [
+            "games"
+        ],
+        "technologies": [
+            "Unity",
+            "C#",
+            "Unity Animation"
+        ],
+        "image": "./assets/images/projects/too-drunk-to-buy-chicken/cover.png",
+        "href": "./projects/too-drunk-to-buy-chicken.html"
+    },
+    {
+        "id": "protokol",
+        "translationKey": "protokolPage",
+        "year": 2026,
+        "order": 5,
+        "categories": [
+            "games"
+        ],
+        "technologies": [],
+        "image": "./assets/images/projects/protokol/cover.png",
+        "href": "./projects/protokol.html"
     }
 ]
