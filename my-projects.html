@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title data-section="catalog" data-value="pageTitle">Mis Proyectos | Santiago Mejía Suárez</title>
+  <link rel="icon" type="image/png" href="./assets/images/icons/SLogo.png" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous" />
+  <link rel="stylesheet" href="./src/css/reset.css" />
+  <link rel="stylesheet" href="./src/css/variables.css" />
+  <link rel="stylesheet" href="./src/css/globals.css" />
+  <link rel="stylesheet" href="./src/css/main.css" />
+  <link rel="stylesheet" href="./src/css/project-catalog.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&family=Stack+Sans+Notch:wght@200..700&display=swap"
+    rel="stylesheet" />
+  <script defer src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+    crossorigin="anonymous"></script>
+  <script defer src="./src/js/main.js"></script>
+  <script defer src="./src/js/project-catalog.js"></script>
+</head>
+
+<body>
+  <header>
+    <nav>
+      <div class="header-nav-container">
+        <div class="header-logo">
+          <a href="./index.html">
+            <img src="./assets/images/icons/myLogoLight.png" alt="Logo de Santiago Mejía Suárez" />
+          </a>
+        </div>
+
+        <ul class="header-nav-links site-nav-links" id="header-nav-links">
+          <li><a href="./index.html" data-section="catalog" data-value="backHome">Volver al inicio</a></li>
+          <li class="header-mobile-social-link"><a href="https://www.linkedin.com/in/santiago-mejiasuarez/"
+              target="_blank" rel="noopener noreferrer" data-section="header" data-value="linkedin">LinkedIn</a></li>
+          <li class="header-mobile-social-link"><a href="https://github.com/SantiagoMejia064" target="_blank"
+              rel="noopener noreferrer" data-section="header" data-value="github">GitHub</a></li>
+        </ul>
+
+        <ul class="header-social-links">
+          <li><a href="https://www.linkedin.com/in/santiago-mejiasuarez/" target="_blank"
+              rel="noopener noreferrer" data-section="header" data-value="linkedin">LinkedIn</a></li>
+          <li><a href="https://github.com/SantiagoMejia064" target="_blank" rel="noopener noreferrer"
+              data-section="header" data-value="github">GitHub</a></li>
+        </ul>
+
+        <div class="languages">
+          <button type="button" class="langbtn" data-language="es" aria-pressed="true" aria-label="Español" lang="es">
+            <img src="./assets/images/icons/flag-es.png" alt="" width="80" height="53" />
+          </button>
+          <button type="button" class="langbtn" data-language="en" aria-pressed="false" aria-label="English" lang="en">
+            <img src="./assets/images/icons/flag-us.png" alt="" width="80" height="42" />
+          </button>
+        </div>
+
+        <div class="dropdown">
+          <a class="btn btn-primary dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+            aria-expanded="false">
+            <img src="./assets/images/icons/documentoIcono.png" alt="Documento" />
+            <span data-section="header" data-value="cv">CV</span>
+          </a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="./assets/documents/CV_Santiago_Mejia_es.pdf"
+                download="CV_Santiago_Mejia_es.pdf" data-section="header" data-value="spanishCv">CV en español</a></li>
+            <li><a class="dropdown-item" href="./assets/documents/CV_Santiago_Mejia_EN.pdf"
+                download="CV_Santiago_Mejia_EN.pdf" data-section="header" data-value="englishCv">English CV</a></li>
+          </ul>
+        </div>
+        <button class="menu-btn" id="menu-btn" type="button" aria-controls="header-nav-links" aria-expanded="false"
+          aria-label="Menú / Menu">☰</button>
+      </div>
+    </nav>
+  </header>
+
+  <main class="catalog">
+    <h1 data-section="catalog" data-value="title">Mis <span>Proyectos.</span></h1>
+
+    <div class="catalog-layout">
+      <details class="catalog-filters" id="catalog-filters" hidden>
+        <summary data-section="catalog" data-value="filters">Filtros</summary>
+        <form id="catalog-filter-form">
+          <div class="catalog-filter-heading">
+            <h2 data-section="catalog" data-value="filters">Filtros</h2>
+            <button type="button" id="catalog-clear" data-section="catalog" data-value="clear">Limpiar filtros</button>
+          </div>
+          <fieldset>
+            <legend data-section="catalog" data-value="category">Categoría</legend>
+            <div class="catalog-category-options" id="catalog-category-options"></div>
+          </fieldset>
+          <fieldset>
+            <legend data-section="catalog" data-value="year">Año</legend>
+            <div class="catalog-filter-options" id="catalog-year-options"></div>
+          </fieldset>
+          <fieldset>
+            <legend data-section="catalog" data-value="technologies">Tecnologías y herramientas</legend>
+            <div class="catalog-filter-options" id="catalog-technology-options"></div>
+          </fieldset>
+        </form>
+      </details>
+
+      <section class="catalog-results" aria-labelledby="catalog-results-title">
+        <h2 class="visually-hidden" id="catalog-results-title" data-section="catalog" data-value="results">Resultados</h2>
+        <p class="catalog-status" role="status">
+          <span id="catalog-loading" data-section="catalog" data-value="loading" hidden>Cargando proyectos…</span>
+          <span id="catalog-count" hidden></span>
+          <span id="catalog-error" data-section="catalog" data-value="error" hidden>No se pudieron cargar los proyectos. Recarga la página para volver a intentarlo.</span>
+        </p>
+
+        <div class="catalog-grid" id="catalog-grid"></div>
+        <p class="catalog-empty" id="catalog-empty" data-section="catalog" data-value="empty" hidden>
+          Ningún proyecto coincide con los filtros seleccionados.
+        </p>
+        <noscript>
+          <p>Activa JavaScript para ver los proyectos. / Enable JavaScript to view the projects.</p>
+        </noscript>
+      </section>
+    </div>
+  </main>
+
+  <!--
+    From Uiverse.io by JohnnyCSilva - https://uiverse.io/JohnnyCSilva/quick-chicken-16
+    MIT License, Copyright (c) JohnnyCSilva (João Silva)
+  -->
+  <template id="catalog-card-template">
+    <a class="catalog-card">
+      <div class="catalog-card-media">
+        <img class="catalog-card-image" alt="" loading="lazy" decoding="async" />
+        <h3 class="catalog-card-title"></h3>
+      </div>
+      <div class="catalog-card-caption">
+        <div class="catalog-card-meta">
+          <span class="catalog-card-category"></span>
+          <time class="catalog-card-year"></time>
+        </div>
+        <p class="catalog-card-description"></p>
+      </div>
+    </a>
+  </template>
+</body>
+
+</html>

@@ -6,21 +6,35 @@ const links = navLinks ? navLinks.querySelectorAll('a') : [];
 
 const langbtns = document.querySelectorAll("[data-language]");
 const textsToChange = document.querySelectorAll("[data-section]");
-const dataPath = window.location.pathname.includes('/projects/') ? '../src/data' : './src/data';
+const portfolioDataPath = new URL('../data/', document.currentScript.src);
+let portfolioTranslations;
+let latestLanguageRequest = 0;
 
-const changeLanguage = (language) => {
-    fetch(`${dataPath}/${language}.json`)
-        .then(res => res.json())
-        .then(data => {
-            textsToChange.forEach((el) =>{
-                const section = el.dataset.section;
-                const value = el.dataset.value;
+const changeLanguage = async (language) => {
+    const request = ++latestLanguageRequest;
 
-                if(data[section] && data[section][value]){
-                    el.innerHTML = data[section][value];
-                }
-            })
-        })
+    try {
+        const response = await fetch(new URL(`${language}.json`, portfolioDataPath));
+        if (!response.ok) throw new Error(`HTTP ${response.status}`);
+        const data = await response.json();
+        if (request !== latestLanguageRequest && portfolioTranslations) return;
+
+        textsToChange.forEach((element) => {
+            const translation = data[element.dataset.section]?.[element.dataset.value];
+            if (translation) element.innerHTML = translation;
+        });
+
+        document.documentElement.lang = language;
+        langbtns.forEach((button) => {
+            if (button.hasAttribute('aria-pressed')) {
+                button.setAttribute('aria-pressed', String(button.dataset.language === language));
+            }
+        });
+        portfolioTranslations = data;
+        document.dispatchEvent(new Event('portfolio:languagechange'));
+    } catch (error) {
+        console.error('Could not load portfolio translations.', error);
+    }
 };
 
 if(menuBtn && navLinks){
@@ -28,10 +42,10 @@ if(menuBtn && navLinks){
         navLinks.classList.toggle('active');
         if(navLinks.classList.contains('active')){
             menuBtn.innerHTML = '×';
-            menuBtn.setAttribute('aria-expanded', 'true')
+            menuBtn.setAttribute('aria-expanded', 'true');
         } else {
             menuBtn.innerHTML = '☰';
-            menuBtn.setAttribute('aria-expanded', 'false')
+            menuBtn.setAttribute('aria-expanded', 'false');
         }
     });
 }
@@ -51,7 +65,7 @@ langbtns.forEach((button) => {
     })
 })
 
-changeLanguage(localStorage.getItem('portfolioLanguage') || 'es');
+const initialPortfolioLanguage = changeLanguage(localStorage.getItem('portfolioLanguage') === 'en' ? 'en' : 'es');
 
 if(header){
     window.addEventListener("scroll",() => {

@@ -2,6 +2,7 @@
     "header": {
         "hero": "Inicio",
         "projects": "Proyectos",
+        "featuredProjects": "Destacados",
         "about": "Sobre Mí",
         "skills": "Habilidades",
         "contact": "Contacto",
@@ -38,6 +39,34 @@
         "next": "Siguiente"
     },
 
+    "catalog": {
+        "pageTitle": "Mis Proyectos | Santiago Mejía Suárez",
+        "title": "Mis <span>Proyectos.</span>",
+        "backHome": "Volver al inicio",
+        "allProjects": "Todos los proyectos",
+        "viewAll": "Ver todos los proyectos",
+        "filters": "Filtros",
+        "clear": "Limpiar filtros",
+        "category": "Categoría",
+        "year": "Año",
+        "technologies": "Tecnologías y herramientas",
+        "results": "Resultados",
+        "loading": "Cargando proyectos…",
+        "countOne": "1 proyecto",
+        "countOther": "{count} proyectos",
+        "empty": "Ningún proyecto coincide con los filtros seleccionados.",
+        "error": "No se pudieron cargar los proyectos. Recarga la página para volver a intentarlo."
+    },
+
+    "catalogCategories": {
+        "all": "Todos",
+        "games": "Videojuegos",
+        "xr": "XR",
+        "web": "Desarrollo web",
+        "multimedia": "Multimedia",
+        "vision": "Visión computacional"
+    },
+
     "projectCommon": {
         "overview": "Descripción General",
         "role": "Mi Rol",
@@ -55,6 +84,8 @@
     "caficultorPage": {
         "eyebrow": "Proyecto XR",
         "title": "Caficultor VR",
+        "catalogSummary": "Experiencia en Meta Quest sobre el proceso del café.",
+        "coverAlt": "Portada de la experiencia de realidad virtual Caficultor VR",
         "summary": "Experiencia inmersiva para Meta Quest sobre buenas prácticas del proceso del café.",
         "year": "2025 - Nebuly Studios",
         "role": "Ingeniero Multimedia — Desarrollo XR",
@@ -77,6 +108,8 @@
     "molassaultPage": {
         "eyebrow": "Videojuego narrativo",
         "title": "Molassault",
+        "catalogSummary": "Aventura 3D de exploración y puzles.",
+        "coverAlt": "Captura de la página de inicio de Molassault",
         "summary": "Aventura narrativa 3D sobre amistad, verdad y negligencia corporativa.",
         "year": "2026 - Nebuly Studios",
         "role": "Game Designer — Narrative Designer",
@@ -99,6 +132,8 @@
     "bankPage": {
         "eyebrow": "Proyecto full stack",
         "title": "Banco de Occidente",
+        "catalogSummary": "Clon web con registro, inicio de sesión y MySQL.",
+        "coverAlt": "Captura de la réplica web del Banco de Occidente",
         "summary": "Clon funcional con autenticación, sesiones, bcrypt, Node.js y MySQL.",
         "year": "2025",
         "role": "Frontend & Backend",
@@ -122,6 +157,8 @@
     "fantaPage": {
         "eyebrow": "Branding conceptual",
         "title": "Fanta Blast",
+        "catalogSummary": "Identidad visual, piezas gráficas y spot publicitario.",
+        "coverAlt": "Pieza gráfica principal de la marca conceptual Fanta Blast",
         "summary": "Creación integral de una marca desde cero, desde naming hasta piezas promocionales.",
         "year": "2025",
         "role": "Diseño de identidad visual",
@@ -144,6 +181,8 @@
     "residentPage": {
         "eyebrow": "Videojuego 3D",
         "title": "Resident Evil Remake",
+        "catalogSummary": "Videojuego 3D de terror con enemigos y puzles.",
+        "coverAlt": "Portada del videojuego inspirado en Resident Evil",
         "summary": "Videojuego inspirado en Resident Evil 1 desarrollado en Unity con IA, puzzles y menú principal.",
         "year": "2025",
         "role": "Desarrollo de videojuegos 3D",
@@ -165,6 +204,8 @@
     "pcPage": {
         "eyebrow": "Modelado 3D",
         "title": "Modelado PC Gamer",
+        "catalogSummary": "Modelo 3D, texturas y render de una PC gamer.",
+        "coverAlt": "Render del modelo 3D de una PC gamer",
         "summary": "Modelo realista de una PC Gamer desarrollado en Blender, Substance 3D Painter y Cycles.",
         "year": "2025",
         "role": "Modelado, texturización y render",
@@ -188,9 +229,9 @@
         "title": "Sobre Mí",
         "text": "Apasionado por el desarrollo de experiencias digitales interactivas, con enfoque en tecnologías XR (Realidad Aumentada, Virtual y Mixta), diseño interactivo y desarrollo de videojuegos. He trabajado en proyectos de realidad virtual, desarrollo web, desarrollo de videojuegos y producción multimedia, combinando creatividad y tecnología para crear soluciones innovadoras.<br><br>Tengo experiencia en el desarrollo de aplicaciones en Unity, diseño de interfaces UI/UX con Figma, modelado y animación 3D, desarrollo web y uso de la suite Adobe. Me enfoco en construir experiencias inmersivas centradas en el usuario, priorizando la usabilidad, la estética y la funcionalidad.",
         "educationTitle": "🎓 Educación",
-        "educationText": "Universidad Autónoma de Occidente<br>Ingeniería Multimedia<br>2023 - Actualidad",
+        "educationText": "<strong>Universidad Autónoma de Occidente</strong><br>Ingeniería Multimedia<br>2023 - Actualidad",
         "experienceTitle": "💼 Experiencia",
-        "experienceText": "Nebuly Studios<br>Desarrollo XR<br>Videojuegos<br>Desarrollo Web",
+        "experienceText": "<strong>Nebuly Studios</strong><br>Desarrollo XR<br>Videojuegos<br>Desarrollo Web",
         "interestsTitle": "🚀 Intereses",
         "interestsText": "Realidad Virtual<br>Videojuegos<br>UX/UI<br>Inteligencia Artificial<br>Desarrollo Web"
     },

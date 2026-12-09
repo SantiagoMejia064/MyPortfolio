@@ -11,8 +11,8 @@
         --primary-hover: #3b82f6;
 
         /* Secundario */
-        --secondary: #0e726a;
-        --secondary-transparent: #0f766d81;
+        --secondary: #0f766e;
+        --secondary-transparent: #0f766e81;
 
         /* Texto */
         --text-primary: #e5e7eb;
@@ -29,11 +29,11 @@
         --orange: #f59e0b;
 
         /* Gradientes */
-        --gradient-primary: linear-gradient(135deg, #0b1120, #2563eb);
+        --gradient-primary: linear-gradient(135deg, var(--bg-primary), var(--primary));
 
-        --gradient-secondary: linear-gradient(135deg, #111827, #0f766e);
+        --gradient-secondary: linear-gradient(135deg, var(--bg-surface), var(--secondary));
 
-        --gradient-premium: linear-gradient(135deg, #0d1b2a, #3b82f6);
+        --gradient-premium: linear-gradient(135deg, var(--accent-dark), var(--primary-hover));
 
-        --gradient-primary-radial: radial-gradient(ellipse , #2563eb 10%, #0b1120 70%);
+        --gradient-primary-radial: radial-gradient(ellipse, var(--primary) 10%, var(--bg-primary) 70%);
 }

@@ -2,6 +2,7 @@
     "header": {
         "hero": "Home",
         "projects": "Projects",
+        "featuredProjects": "Featured",
         "about": "About me",
         "skills": "Skills",
         "contact": "Contact",
@@ -38,6 +39,34 @@
         "next": "Next"
     },
 
+    "catalog": {
+        "pageTitle": "My Projects | Santiago Mejía Suárez",
+        "title": "My <span>Projects.</span>",
+        "backHome": "Back to home",
+        "allProjects": "All projects",
+        "viewAll": "View all projects",
+        "filters": "Filters",
+        "clear": "Clear filters",
+        "category": "Category",
+        "year": "Year",
+        "technologies": "Technologies & tools",
+        "results": "Results",
+        "loading": "Loading projects…",
+        "countOne": "1 project",
+        "countOther": "{count} projects",
+        "empty": "No projects match the selected filters.",
+        "error": "Projects could not be loaded. Reload the page to try again."
+    },
+
+    "catalogCategories": {
+        "all": "All",
+        "games": "Video games",
+        "xr": "XR",
+        "web": "Web development",
+        "multimedia": "Multimedia",
+        "vision": "Computer vision"
+    },
+
     "projectCommon": {
         "overview": "Overview",
         "role": "My Role",
@@ -55,6 +84,8 @@
     "caficultorPage": {
         "eyebrow": "XR Project",
         "title": "Caficultor VR",
+        "catalogSummary": "Meta Quest experience about the coffee-making process.",
+        "coverAlt": "Cover of the Caficultor VR virtual reality experience",
         "summary": "Immersive Meta Quest experience about best practices in the coffee process.",
         "year": "2025 - Nebuly Studios",
         "role": "Multimedia Engineer — XR Development",
@@ -77,6 +108,8 @@
     "molassaultPage": {
         "eyebrow": "Narrative video game",
         "title": "Molassault",
+        "catalogSummary": "3D adventure with exploration and puzzles.",
+        "coverAlt": "Screenshot of the Molassault homepage",
         "summary": "3D narrative adventure about friendship, truth, and corporate negligence.",
         "year": "2026 - Nebuly Studios",
         "role": "Game Designer — Narrative Designer",
@@ -99,6 +132,8 @@
     "bankPage": {
         "eyebrow": "Full stack project",
         "title": "Banco de Occidente",
+        "catalogSummary": "Web clone with sign-up, login, and MySQL.",
+        "coverAlt": "Screenshot of the Banco de Occidente website clone",
         "summary": "Functional clone with authentication, sessions, bcrypt, Node.js, and MySQL.",
         "year": "2025",
         "role": "Frontend & Backend",
@@ -122,6 +157,8 @@
     "fantaPage": {
         "eyebrow": "Conceptual branding",
         "title": "Fanta Blast",
+        "catalogSummary": "Visual identity, graphics, and an advertising spot.",
+        "coverAlt": "Key visual for the Fanta Blast concept brand",
         "summary": "Complete brand creation from scratch, from naming to promotional pieces.",
         "year": "2025",
         "role": "Visual identity design",
@@ -144,6 +181,8 @@
     "residentPage": {
         "eyebrow": "3D video game",
         "title": "Resident Evil Remake",
+        "catalogSummary": "3D horror game with enemies and puzzles.",
+        "coverAlt": "Cover of the Resident Evil-inspired video game",
         "summary": "Video game inspired by Resident Evil 1 developed in Unity with AI, puzzles, and main menu.",
         "year": "2025",
         "role": "3D game development",
@@ -165,6 +204,8 @@
     "pcPage": {
         "eyebrow": "3D Modeling",
         "title": "Gaming PC Model",
+        "catalogSummary": "3D model, textures, and render of a gaming PC.",
+        "coverAlt": "Render of the 3D gaming PC model",
         "summary": "Realistic gaming PC model developed in Blender, Substance 3D Painter, and Cycles.",
         "year": "2025",
         "role": "Modeling, texturing, and rendering",
@@ -188,9 +229,9 @@
         "title": "About Me",
         "text": "Passionate about developing interactive digital experiences, with a focus on XR technologies (Augmented, Virtual, and Mixed Reality), interactive design, and video game development. I have worked on virtual reality, web development, video game, and multimedia production projects, combining creativity and technology to create innovative solutions.<br><br>I have experience developing applications in Unity, designing UI/UX interfaces with Figma, 3D modeling and animation, web development, and using the Adobe suite. I focus on building immersive user-centered experiences, prioritizing usability, aesthetics, and functionality.",
         "educationTitle": "🎓 Education",
-        "educationText": "Universidad Autónoma de Occidente<br>Multimedia Engineering<br>2023 - Present",
+        "educationText": "<strong>Universidad Autónoma de Occidente</strong><br>Multimedia Engineering<br>2023 - Present",
         "experienceTitle": "💼 Experience",
-        "experienceText": "Nebuly Studios<br>XR Development<br>Video Games<br>Web Development",
+        "experienceText": "<strong>Nebuly Studios</strong><br>XR Development<br>Video Games<br>Web Development",
         "interestsTitle": "🚀 Interests",
         "interestsText": "Virtual Reality<br>Video Games<br>UX/UI<br>Artificial Intelligence<br>Web Development"
     },

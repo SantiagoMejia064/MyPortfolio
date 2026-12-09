@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en">
+<html lang="es">
 
 <head>
   <meta charset="UTF-8" />
@@ -68,12 +68,14 @@
           </a>
         </div>
 
-        <ul class="header-nav-links" id="header-nav-links">
+        <ul class="header-nav-links site-nav-links" id="header-nav-links">
           <li><a href="#hero" data-section="header" data-value="hero">Inicio</a></li>
-          <li><a href="#projects" data-section="header" data-value="projects">Proyectos</a></li>
+          <li><a href="#projects" data-section="header" data-value="featuredProjects">Destacados</a></li>
           <li><a href="#about" data-section="header" data-value="about">Sobre Mí</a></li>
           <li><a href="#skills" data-section="header" data-value="skills">Habilidades</a></li>
           <li><a href="#contact" data-section="header" data-value="contact">Contacto</a></li>
+          <li><a class="header-projects-link" href="./my-projects.html" data-section="catalog"
+              data-value="allProjects">Todos los proyectos</a></li>
           <li class="header-mobile-social-link"><a href="https://www.linkedin.com/in/santiago-mejiasuarez/"
               target="_blank" rel="noopener noreferrer" data-section="header" data-value="linkedin">LinkedIn</a></li>
           <li class="header-mobile-social-link"><a href="https://github.com/SantiagoMejia064" target="_blank"
@@ -97,8 +99,12 @@
           -->
 
         <div class="languages">
-          <button class="langbtn" data-language="es">🇪🇸</button>
-          <button class="langbtn" data-language="en">🇺🇸</button>
+          <button type="button" class="langbtn" data-language="es" aria-pressed="true" aria-label="Español" lang="es">
+            <img src="./assets/images/icons/flag-es.png" alt="" width="80" height="53" />
+          </button>
+          <button type="button" class="langbtn" data-language="en" aria-pressed="false" aria-label="English" lang="en">
+            <img src="./assets/images/icons/flag-us.png" alt="" width="80" height="42" />
+          </button>
         </div>
         <div class="dropdown">
           <a class="btn btn-primary dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
@@ -120,7 +126,8 @@
           </ul>
 
         </div>
-        <button class="menu-btn" id="menu-btn">☰</button>
+        <button class="menu-btn" id="menu-btn" type="button" aria-controls="header-nav-links" aria-expanded="false"
+          aria-label="Menú / Menu">☰</button>
       </div>
     </nav>
   </header>
@@ -293,7 +300,11 @@
 
     <!-----------------------------------------------------Sección Proyectos----------------------------------------------------->
     <section id="projects">
-      <h2 data-section="projects" data-value="title">Proyectos Destacados</h2>
+      <div class="featured-projects-heading">
+        <h2 data-section="projects" data-value="title">Proyectos Destacados</h2>
+        <a class="btn-contacto featured-projects-link" href="./my-projects.html" data-section="catalog"
+          data-value="viewAll">Ver todos los proyectos</a>
+      </div>
 
 
       <div id="carouselExampleCaptions" class="carousel slide projects-carousel" data-bs-ride="carousel"
@@ -427,55 +438,40 @@
         </div>
 
         <div class="about-cards">
-
-          <div class="education">
-
-            <h4 data-section="about" data-value="educationTitle">🎓 Educación</h4>
-
-            <div class="card" style="width: 18rem;">
-              <img src="./assets/images/profile/UAOEducation.jpg" class="card-img-top" alt="...">
-              <div class="card-body">
-                <p class="card-text" data-section="about" data-value="educationText">Universidad Autónoma de Occidente
-                  Ingeniería Multimedia
-                  2023 - Actualidad</p>
-              </div>
+          <article class="card about-card">
+            <img src="./assets/images/profile/UAOEducation.jpg" class="card-img-top" alt="" loading="lazy" />
+            <div class="card-body">
+              <h3 data-section="about" data-value="educationTitle">🎓 Educación</h3>
+              <p class="card-text" data-section="about" data-value="educationText">
+                <strong>Universidad Autónoma de Occidente</strong><br>
+                Ingeniería Multimedia<br>
+                2023 - Actualidad
+              </p>
             </div>
+          </article>
 
-          </div>
-
-          <div class="experience">
-
-            <h4 data-section="about" data-value="experienceTitle">💼 Experiencia</h4>
-
-            <div class="card" style="width: 18rem;">
-              <img src="./assets/images/profile/experience.jpg" class="card-img-top" alt="...">
-              <div class="card-body">
-                <p class="card-text" data-section="about" data-value="experienceText">Nebuly Studios<br>
-                  Desarrollo XR<br>
-                  Videojuegos<br>
-                  Desarrollo Web</p>
-              </div>
+          <article class="card about-card">
+            <img src="./assets/images/profile/experience.jpg" class="card-img-top" alt="" loading="lazy" />
+            <div class="card-body">
+              <h3 data-section="about" data-value="experienceTitle">💼 Experiencia</h3>
+              <p class="card-text" data-section="about" data-value="experienceText"><strong>Nebuly Studios</strong><br>
+                Desarrollo XR<br>
+                Videojuegos<br>
+                Desarrollo Web</p>
             </div>
+          </article>
 
-          </div>
-
-          <div class="interesting">
-
-            <h4 data-section="about" data-value="interestsTitle">🚀 Intereses</h4>
-
-            <div class="card" style="width: 18rem;">
-              <img src="./assets/images/profile/intereses.jpg" class="card-img-top" alt="...">
-              <div class="card-body">
-                <p class="card-text" data-section="about" data-value="interestsText">Realidad Virtual<br>
-                  Videojuegos<br>
-                  UX/UI<br>
-                  Inteligencia Artificial<br>
-                  Desarrollo Web</p>
-              </div>
+          <article class="card about-card">
+            <img src="./assets/images/profile/intereses.jpg" class="card-img-top" alt="" loading="lazy" />
+            <div class="card-body">
+              <h3 data-section="about" data-value="interestsTitle">🚀 Intereses</h3>
+              <p class="card-text" data-section="about" data-value="interestsText">Realidad Virtual<br>
+                Videojuegos<br>
+                UX/UI<br>
+                Inteligencia Artificial<br>
+                Desarrollo Web</p>
             </div>
-
-          </div>
-
+          </article>
         </div>
 
       </div>
@@ -641,7 +637,7 @@
 
         <div class="contact-cards-panel">
 
-          <div>
+          <div class="contact-email">
 
             <a class="contact-card" href="mailto:mejiasantiago0604@gmail.com?subject=Contacto desde tu portafolio"
               target="_blank">

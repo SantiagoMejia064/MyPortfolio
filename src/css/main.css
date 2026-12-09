@@ -58,21 +58,37 @@ header {
 
 header.scrolled .header-nav-container {
     background-color: var(--bg-primary-transparent);
-    box-shadow: 0 8px 10px #2564eb2f;
+    box-shadow: 0 8px 10px color-mix(in srgb, var(--primary) 18%, transparent);
     border-radius: 50px;
 }
 
 .languages {
     display: flex;
+    align-items: center;
     gap: .5rem;
 }
 
 .langbtn {
+    display: grid;
+    place-items: center;
+    min-height: 24px;
     background-color: transparent;
     color: var(--white);
     font-size: 1.25rem;
     border: 0;
     cursor: pointer;
+}
+
+/* Flag images from Flagpedia (https://flagpedia.net). */
+.langbtn img {
+    width: 22px;
+    height: auto;
+    border-radius: 2px;
+}
+
+.langbtn:focus-visible {
+    outline: 2px solid var(--primary-hover);
+    outline-offset: 4px;
 }
 
 .header-logo {
@@ -102,9 +118,11 @@ header.scrolled .header-nav-container {
 
 .header-nav-links {
     display: flex;
+    align-items: center;
     gap: clamp(12px, 1.4vw, 20px);
     justify-content: flex-start;
     list-style: none;
+    margin-bottom: 0;
 }
 
 .header-nav-links a {
@@ -119,15 +137,42 @@ header.scrolled .header-nav-container {
     text-shadow: 0 0 2px var(--primary-hover);
 }
 
+.header-nav-links .header-projects-link {
+    display: inline-block;
+    padding: 7px 12px;
+    border: 1px solid var(--primary);
+    border-radius: 30px;
+    background: var(--bg-surface);
+    white-space: nowrap;
+}
+
+.header-nav-links .header-projects-link:is(:hover, :focus-visible),
+.featured-projects-link:is(:hover, :focus-visible) {
+    color: var(--white);
+    box-shadow: 0 0 14px var(--secondary-transparent);
+}
+
+.header-projects-link:focus-visible,
+.featured-projects-link:focus-visible {
+    outline: 2px solid var(--primary-hover);
+    outline-offset: 3px;
+}
+
+.site-nav-links {
+    padding-inline-start: 0;
+}
+
 .header-mobile-social-link {
     display: none;
 }
 
 .header-social-links {
     display: flex;
+    align-items: center;
     gap: clamp(12px, 1.4vw, 20px);
     justify-content: flex-end;
-
+    margin: 0;
+    padding: 0;
     list-style: none;
 }
 
@@ -258,7 +303,7 @@ header.scrolled .header-nav-container {
 
 .hero-image img {
     filter:
-        drop-shadow(0 0 30px #0e726a);
+        drop-shadow(0 0 30px var(--secondary));
 }
 
 .carousel-hero {
@@ -322,8 +367,24 @@ header.scrolled .header-nav-container {
     padding: 50px 25px;
 }
 
-#projects h2 {
-    text-align: center;
+.featured-projects-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    width: min(1160px, 100%);
+    margin-inline: auto;
+}
+
+.featured-projects-heading h2 {
+    font-size: clamp(2rem, 4.8vw, 4.5rem);
+}
+
+.featured-projects-heading .featured-projects-link {
+    display: inline-block;
+    flex-shrink: 0;
+    padding: 12px 20px;
+    margin: 0;
 }
 
 .projects-carousel {
@@ -375,10 +436,11 @@ header.scrolled .header-nav-container {
 }
 
 .about-info {
-    display: flex;
-    text-align: justify;
-
+    max-width: 78ch;
+    margin-inline: auto;
     padding: 20px 0;
+    color: var(--white);
+    line-height: 1.7;
 }
 
 .holograma {
@@ -386,65 +448,42 @@ header.scrolled .header-nav-container {
 }
 
 .about-cards {
-    padding: 20px 0;
-    display: flex;
-    flex-wrap: wrap;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: clamp(16px, 2.5vw, 30px);
+    max-width: 1100px;
+    margin-inline: auto;
+    padding-block: 20px;
+}
 
-    justify-content: center;
-    align-items: flex-start;
-    text-align: center;
-
+.about-card {
+    overflow: hidden;
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    background-color: var(--bg-surface);
     color: var(--text-primary);
-    gap: 50px;
+    box-shadow: 0 8px 20px var(--bg-primary-transparent);
 }
 
-.about-cards>div {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    width: min(18rem, 100%);
+.about-card .card-img-top {
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    border-bottom: 1px solid var(--border);
 }
 
-.about-cards h4 {
-    width: 100%;
-    padding: 20px 0;
-
-    background-color: var(--bg-primary);
-
-    box-shadow: 0 0 15px var(--bg-primary);
-    border-width: 0;
-    border-radius: 5px;
-
-    transition: transform 0.3s ease;
+.about-card .card-body {
+    padding: clamp(16px, 2vw, 24px);
 }
 
-.about-cards h4:hover {
-    transform: scale(1.05);
-    box-shadow: 0 0 35px var(--primary);
+.about-card h3 {
+    margin-bottom: 10px;
+    color: var(--white);
+    font-size: 1.25rem;
+    font-weight: 600;
 }
 
-
-.card {
-    background-color: var(--bg-primary);
-    color: var(--text-primary);
-    padding: 20px;
-    width: min(18rem, 100%) !important;
-    min-height: 330px;
-
-    box-shadow: 0 0 15px var(--bg-primary);
-    border-width: 0;
-
-    transition: transform 0.3s ease, box-shadow 0.3s ease;
-}
-
-.card:hover {
-    transform: scale(1.05) translateY(10px);
-
-    box-shadow: 0 0 35px var(--primary);
-}
-
-.card-img-top {
-    border-radius: 15px;
+.about-card .card-text {
+    line-height: 1.65;
 }
 
 /* --------------------------------------------------- HABILIDADES --------------------------------------------------- */
@@ -663,17 +702,22 @@ header.scrolled .header-nav-container {
     gap: 20px;
 }
 
-.contact-cards-panel>div {
-    flex: 1 1 calc((100% - 40px) / 3);
+.contact-cards-panel > div {
+    flex: 1 1 240px;
     max-width: 400px;
     min-width: 0;
+}
+
+.contact-cards-panel > .contact-email {
+    flex-basis: min(320px, 100%);
 }
 
 .contact-card {
     display: flex;
     margin: 0;
-    padding: 20px;
-    min-height: 100px;
+    gap: 12px;
+    padding: clamp(12px, 1.5vw, 20px);
+    min-height: 100%;
     width: 100%;
     text-align: center;
     backdrop-filter: blur(25px);
@@ -682,8 +726,6 @@ header.scrolled .header-nav-container {
     border-width: 5px;
     border-style: solid;
     border-color: var(--secondary);
-    border-radius: 15px;
-
     align-items: center;
 
     text-decoration: none;
@@ -698,16 +740,23 @@ header.scrolled .header-nav-container {
 }
 
 .contact-card img {
-    max-width: 50px;
-    padding: 10px;
+    flex: none;
+    width: 32px;
+    height: 32px;
+    object-fit: contain;
 }
 
 .info-contact-card {
+    min-width: 0;
     text-align: start;
 }
 
 .info-contact-card p {
     overflow-wrap: anywhere;
+}
+
+.contact-email .info-contact-card p {
+    font-size: .9rem;
 }
 
 .resalt-text {
@@ -728,10 +777,6 @@ footer {
 /* -------------------------------------------- RESPONSIVE --------------------------------------------  */
 
 @media (max-width: 1200px) {
-    .header-nav-container {
-        grid-template-columns: auto minmax(0, 1fr) auto auto auto;
-    }
-
     .header-social-links {
         display: none;
     }
@@ -760,9 +805,7 @@ footer {
     .skill-node {
         width: min(300px, 100%);
     }
-}
 
-@media (max-width: 992px) {
     .menu-btn {
         display: block;
     }
@@ -782,6 +825,7 @@ footer {
         padding: 1rem 0;
         clip-path: circle(0px at 90% -10%);
         pointer-events: none;
+        visibility: hidden;
         background-color: var(--bg-surface-2);
         border-radius: 20px;
         z-index: 1001;
@@ -790,6 +834,7 @@ footer {
     .header-nav-links.active {
         clip-path: circle(1000px at 90% -10%);
         pointer-events: all;
+        visibility: visible;
     }
 
     .header-nav-links li {
@@ -827,7 +872,7 @@ footer {
         transition-delay: 0.6s;
     }
 
-    .header-nav-links li:nth-child(7) {
+    .header-nav-links li:nth-child(n+7) {
         transition-delay: 0.7s;
     }
 
@@ -850,7 +895,9 @@ footer {
         color: var(--white);
         background-color: var(--secondary-transparent);
     }
+}
 
+@media (max-width: 992px) {
     .hero-container {
         grid-template-columns: 1fr;
         min-height: auto;
@@ -900,9 +947,6 @@ footer {
         width: 100%;
     }
 
-    .contact-cards-panel>div {
-        flex-basis: min(400px, 100%);
-    }
 }
 
 @media (max-width: 768px) {
@@ -924,15 +968,19 @@ footer {
         padding: 16px;
     }
 
+    .featured-projects-heading {
+        flex-direction: column;
+        text-align: center;
+    }
+
     .projects-carousel:hover,
-    .card:hover,
-    .about-cards h4:hover,
     .contact-card:hover {
         transform: none;
     }
 
-    .about-info {
-        text-align: left;
+    .about-cards {
+        grid-template-columns: minmax(0, 1fr);
+        max-width: 460px;
     }
 
     .skills-orbit {
@@ -1010,10 +1058,6 @@ footer {
         height: 260px;
     }
 
-    .about-cards {
-        gap: 28px;
-    }
-
     .skill-center {
         width: 190px;
         height: 190px;
@@ -1025,6 +1069,7 @@ footer {
 
     .contact-container {
         width: 100%;
+        padding-inline: clamp(8px, 3vw, 16px);
     }
 
     .btn-writeme {
@@ -1034,6 +1079,7 @@ footer {
 
     .contact-card {
         flex-direction: column;
+        padding-inline: clamp(8px, 2.5vw, 12px);
     }
 
     .info-contact-card {

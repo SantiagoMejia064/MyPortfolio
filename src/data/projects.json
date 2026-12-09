@@ -1,1 +1,62 @@
-[]
+[
+    {
+        "id": "molassault",
+        "translationKey": "molassaultPage",
+        "year": 2026,
+        "order": 1,
+        "categories": ["games", "web"],
+        "technologies": ["Unity", "C#", "Vercel"],
+        "image": "./assets/images/projects/molassault/inicioWebMollasault.jpg",
+        "href": "./projects/molassault.html"
+    },
+    {
+        "id": "caficultor-vr",
+        "translationKey": "caficultorPage",
+        "year": 2025,
+        "order": 1,
+        "categories": ["xr"],
+        "technologies": ["Unity", "C#", "XR Interaction Toolkit", "Blender", "Meta Quest", "Adobe Suite"],
+        "image": "./assets/images/projects/caficultor-vr/portafa_caficultorVR.jpg",
+        "href": "./projects/caficultor-vr.html"
+    },
+    {
+        "id": "banco-occidente",
+        "translationKey": "bankPage",
+        "year": 2025,
+        "order": 2,
+        "categories": ["web"],
+        "technologies": ["HTML", "CSS", "JavaScript", "Node.js", "MySQL", "bcrypt", "XAMPP"],
+        "image": "./assets/images/projects/banco_de_occidente/copiaBancoDeOccidente.jpg",
+        "href": "./projects/banco-occidente.html"
+    },
+    {
+        "id": "resident-evil",
+        "translationKey": "residentPage",
+        "year": 2025,
+        "order": 3,
+        "categories": ["games"],
+        "technologies": ["Unity", "C#", "GitHub"],
+        "image": "./assets/images/projects/resident_evil/portada_resident_evil.jpg",
+        "href": "./projects/resident-evil.html"
+    },
+    {
+        "id": "fanta-blast",
+        "translationKey": "fantaPage",
+        "year": 2025,
+        "order": 4,
+        "categories": ["multimedia"],
+        "technologies": ["Adobe Suite", "Illustrator", "Photoshop", "Premiere", "After Effects"],
+        "image": "./assets/images/projects/Fanta_blast/key_visual.jpg",
+        "href": "./projects/fanta-blast.html"
+    },
+    {
+        "id": "pc-gamer",
+        "translationKey": "pcPage",
+        "year": 2025,
+        "order": 5,
+        "categories": ["multimedia"],
+        "technologies": ["Blender", "Substance 3D Painter", "Cycles", "PBR"],
+        "image": "./assets/images/projects/Objeto_realista/General-1.jpg",
+        "href": "./projects/pc-gamer.html"
+    }
+]
