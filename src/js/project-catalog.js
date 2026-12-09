@@ -26,7 +26,14 @@ async function initializeProjectCatalog() {
         input.defaultChecked = checked;
         if (isCategory) input.className = 'visually-hidden';
         text.textContent = labelText;
-        label.append(input, text);
+        label.append(input);
+        if (!isCategory) {
+            const checkmark = document.createElement('span');
+            checkmark.className = 'catalog-checkmark';
+            checkmark.setAttribute('aria-hidden', 'true');
+            label.append(checkmark);
+        }
+        label.append(text);
         container.append(label);
 
         return text;

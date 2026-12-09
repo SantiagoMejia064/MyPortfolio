@@ -17,6 +17,7 @@
   <link rel="stylesheet" href="../src/css/globals.css" />
   <link rel="stylesheet" href="../src/css/main.css" />
   <link rel="stylesheet" href="../src/css/project-detail.css" />
+  <link rel="stylesheet" href="../src/css/project-gallery.css" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Stack+Sans+Notch:wght@200..700&display=swap" rel="stylesheet" />
@@ -28,43 +29,70 @@
   <header>
     <nav>
       <div class="header-nav-container">
-        <div class="header-logo"><a href="../index.html#hero"><img src="../assets/images/icons/myLogoLight.png"
-              alt="Logo de Santiago Mejía Suárez" /></a></div>
-        <ul class="header-nav-links" id="header-nav-links">
+        <div class="header-logo">
+          <a href="../index.html#hero">
+            <img src="../assets/images/icons/myLogoLight.png" alt="Logo de Santiago Mejía Suárez" />
+          </a>
+        </div>
+
+        <ul class="header-nav-links site-nav-links" id="header-nav-links">
           <li><a href="../index.html#hero" data-section="header" data-value="hero">Inicio</a></li>
-          <li><a href="../index.html#projects" data-section="header" data-value="projects">Proyectos</a></li>
+          <li><a href="../index.html#projects" data-section="header" data-value="featuredProjects">Destacados</a></li>
           <li><a href="../index.html#about" data-section="header" data-value="about">Sobre Mí</a></li>
           <li><a href="../index.html#skills" data-section="header" data-value="skills">Habilidades</a></li>
           <li><a href="../index.html#contact" data-section="header" data-value="contact">Contacto</a></li>
+          <li><a class="header-projects-link" href="../my-projects.html" data-section="catalog"
+              data-value="allProjects">Todos los proyectos</a></li>
           <li class="header-mobile-social-link"><a href="https://www.linkedin.com/in/santiago-mejiasuarez/"
               target="_blank" rel="noopener noreferrer" data-section="header" data-value="linkedin">LinkedIn</a></li>
           <li class="header-mobile-social-link"><a href="https://github.com/SantiagoMejia064" target="_blank"
               rel="noopener noreferrer" data-section="header" data-value="github">GitHub</a></li>
         </ul>
+
         <ul class="header-social-links">
           <li><a href="https://www.linkedin.com/in/santiago-mejiasuarez/" target="_blank" rel="noopener noreferrer"
               data-section="header" data-value="linkedin">LinkedIn</a></li>
           <li><a href="https://github.com/SantiagoMejia064" target="_blank" rel="noopener noreferrer"
               data-section="header" data-value="github">GitHub</a></li>
         </ul>
-        <div class="languages"><button class="langbtn" data-language="es">🇪🇸</button><button class="langbtn"
-            data-language="en">🇺🇸</button></div>
-        <div class="dropdown"><a class="btn btn-primary dropdown-toggle" href="#" role="button"
-            data-bs-toggle="dropdown" aria-expanded="false"><img src="../assets/images/icons/documentoIcono.png"
-              alt="Documento" /><span data-section="header" data-value="cv">CV</span></a>
+<div class="languages">
+          <button type="button" class="langbtn" data-language="es" aria-pressed="true" aria-label="Español" lang="es">
+            <img src="../assets/images/icons/flag-es.png" alt="" width="80" height="53" />
+          </button>
+          <button type="button" class="langbtn" data-language="en" aria-pressed="false" aria-label="English" lang="en">
+            <img src="../assets/images/icons/flag-us.png" alt="" width="80" height="42" />
+          </button>
+        </div>
+        <div class="dropdown">
+          <a class="btn btn-primary dropdown-toggle" href="../index.html#" role="button" data-bs-toggle="dropdown"
+            aria-expanded="false">
+            <img src="../assets/images/icons/documentoIcono.png" alt="Documento" />
+            <span data-section="header" data-value="cv">CV</span>
+          </a>
+
           <ul class="dropdown-menu">
-            <li><a class="dropdown-item" href="../assets/documents/HOJA_DE_VIDA-SANTIAGO_MEJIA_SUAREZ.pdf"
-                download="HOJA_DE_VIDA-SANTIAGO_MEJIA_SUAREZ.pdf" data-section="header" data-value="spanishCv">CV en
-                español</a></li>
-            <li><a class="dropdown-item" href="../assets/documents/Resume-Santiago_Mejia_Suarez.pdf"
-                download="Resume-Santiago_Mejia_Suarez.pdf" data-section="header" data-value="englishCv">English CV</a>
+            <li>
+              <a class="dropdown-item" href="../assets/documents/CV_Santiago_Mejia_es.pdf"
+                download="CV_Santiago_Mejia_es.pdf" data-section="header" data-value="spanishCv">CV en
+                español</a>
+            </li>
+            <li>
+              <a class="dropdown-item" href="../assets/documents/CV_Santiago_Mejia_EN.pdf"
+                download="CV_Santiago_Mejia_EN.pdf" data-section="header" data-value="englishCv">English CV</a>
             </li>
           </ul>
-        </div><button class="menu-btn" id="menu-btn">☰</button>
+
+        </div>
+        <button class="menu-btn" id="menu-btn" type="button" aria-controls="header-nav-links" aria-expanded="false"
+          aria-label="Menú / Menu">☰</button>
       </div>
     </nav>
   </header>
   <main class="project-detail">
+    <div class="project-detail-toolbar">
+      <a class="project-nav-link" href="../my-projects.html" data-section="catalog"
+        data-value="allProjects">Todos los proyectos</a>
+    </div>
     <section class="project-detail-hero">
       <div class="project-detail-hero-content"><span class="project-eyebrow" data-section="fantaPage"
           data-value="eyebrow">Branding conceptual</span>
@@ -80,7 +108,7 @@
     </section>
     <section class="project-detail-section">
       <div class="project-detail-inner project-detail-grid">
-        <article class="project-card featured"><span class="project-section-label" data-section="projectCommon"
+        <article class="project-card"><span class="project-section-label" data-section="projectCommon"
             data-value="overview">Descripción General</span>
           <h2 data-section="fantaPage" data-value="overviewTitle">Una marca conceptual completa</h2>
           <p data-section="fantaPage" data-value="overviewText">Fanta Blast fue un ejercicio de creación integral de
@@ -160,6 +188,7 @@
   </main>
   <script src="../src/js/bootstrap-init.js"></script>
   <script src="../src/js/main.js"></script>
+  <script src="../src/js/project-gallery.js"></script>
 </body>
 
 </html>

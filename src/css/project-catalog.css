@@ -38,13 +38,30 @@
 
 .catalog-filters summary {
     display: none;
+    align-items: center;
+    gap: 10px;
     padding: 14px 16px;
     font-weight: 600;
     cursor: pointer;
+    list-style: none;
 }
 
-.catalog-filters summary::marker {
-    color: var(--text-primary);
+.catalog-filters summary::-webkit-details-marker {
+    display: none;
+}
+
+.catalog-filters summary::before {
+    content: "";
+    flex: 0 0 auto;
+    width: 8px;
+    height: 8px;
+    border: solid currentColor;
+    border-width: 0 2px 2px 0;
+    transform: rotate(-45deg);
+}
+
+.catalog-filters[open] summary::before {
+    transform: rotate(45deg);
 }
 
 #catalog-filter-form {
@@ -115,41 +132,89 @@
     background-color: var(--secondary);
 }
 
+/*
+ * From Uiverse.io by Shammy2002 - https://uiverse.io/Shammy2002/evil-shrimp-6
+ * MIT License, Copyright (c) Shammy2002 (TOHIRZODA SH)
+ */
 .catalog-filter-options label {
+    position: relative;
     display: flex;
     align-items: flex-start;
-    gap: 8px;
-    padding-block: 4px;
+    gap: 12px;
+    padding-block: 7px;
     font-size: .875rem;
     cursor: pointer;
+    user-select: none;
+    -webkit-tap-highlight-color: transparent;
 }
 
 .catalog-filter-options input {
+    position: absolute;
+    opacity: 0;
+    width: 1px;
+    height: 1px;
+}
+
+.catalog-checkmark {
+    position: relative;
     flex: 0 0 auto;
-    appearance: none;
-    display: grid;
-    place-items: center;
-    width: 1rem;
-    height: 1rem;
-    margin-top: .16rem;
-    border: 1px solid var(--text-primary);
-    border-radius: 4px;
-    background-color: var(--bg-primary);
-    cursor: pointer;
+    width: 1.6em;
+    height: 1.6em;
+    font-size: 12px;
+    margin-top: 1px;
+    border: 1px solid color-mix(in srgb, var(--white) 25%, transparent);
+    border-radius: 38%;
+    background: color-mix(in srgb, var(--white) 12%, transparent);
+    backdrop-filter: blur(16px) saturate(180%);
+    -webkit-backdrop-filter: blur(16px) saturate(180%);
+    box-shadow: 0 8px 20px var(--bg-primary-transparent),
+        inset 0 1px 2px color-mix(in srgb, var(--white) 50%, transparent);
+    transition: all .4s cubic-bezier(.16, 1, .3, 1);
 }
 
-.catalog-filter-options input:checked {
-    border-color: var(--text-primary);
-    background-color: var(--primary);
+.catalog-filter-options label:hover input:not(:checked) + .catalog-checkmark {
+    background: color-mix(in srgb, var(--white) 20%, transparent);
+    border-color: color-mix(in srgb, var(--white) 40%, transparent);
+    transform: translateY(-1px);
 }
 
-.catalog-filter-options input:checked::before {
+.catalog-filter-options input:checked + .catalog-checkmark {
+    transform: scale(1.22);
+    background: linear-gradient(145deg, var(--primary-hover), var(--primary) 50%, var(--accent-dark));
+    border-color: color-mix(in srgb, var(--white) 45%, transparent);
+    box-shadow: 0 12px 28px var(--primary-transparent),
+        inset 0 2px 4px color-mix(in srgb, var(--white) 60%, transparent),
+        inset 0 -2px 6px color-mix(in srgb, var(--white) 35%, transparent);
+}
+
+.catalog-checkmark::after {
     content: "";
-    width: .34rem;
-    height: .58rem;
+    position: absolute;
+    left: .53em;
+    top: .3em;
+    width: .32em;
+    height: .64em;
     border: solid var(--white);
-    border-width: 0 2px 2px 0;
-    transform: translateY(-1px) rotate(45deg);
+    border-width: 0 .16em .16em 0;
+    border-radius: 2px;
+    opacity: 0;
+    transform: rotate(45deg) scale(.3);
+    transition: all .35s cubic-bezier(.34, 1.56, .64, 1);
+}
+
+.catalog-filter-options input:checked + .catalog-checkmark::after {
+    opacity: 1;
+    transform: rotate(45deg) scale(1);
+}
+
+.catalog-filter-options input:focus-visible + .catalog-checkmark {
+    outline: 2px solid var(--white);
+    outline-offset: 4px;
+}
+
+.catalog-filter-options label:active .catalog-checkmark {
+    transform: scale(.92);
+    transition: transform .15s ease-out;
 }
 
 .catalog :focus-visible {
@@ -313,7 +378,7 @@
     }
 
     .catalog-filters summary {
-        display: list-item;
+        display: flex;
     }
 
     #catalog-filter-form {
@@ -342,6 +407,11 @@
 }
 
 @media (prefers-reduced-motion: reduce) {
+    .catalog-checkmark,
+    .catalog-checkmark::after {
+        transition: none;
+    }
+
     .catalog-card,
     .catalog-card-image,
     .catalog-card-title {
@@ -360,11 +430,15 @@
 
 @media (forced-colors: active) {
     .catalog-filter-options input {
+        position: static;
+        opacity: 1;
+        width: 1rem;
+        height: 1rem;
         appearance: auto;
     }
 
-    .catalog-filter-options input:checked::before {
-        content: none;
+    .catalog-checkmark {
+        display: none;
     }
 
     .catalog-category-options input:checked + span {

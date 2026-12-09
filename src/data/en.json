@@ -68,6 +68,7 @@
     },
 
     "projectCommon": {
+        "closeImage": "Close",
         "overview": "Overview",
         "role": "My Role",
         "technologies": "Technologies Used",

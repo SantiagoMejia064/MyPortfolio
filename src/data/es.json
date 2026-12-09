@@ -68,6 +68,7 @@
     },
 
     "projectCommon": {
+        "closeImage": "Cerrar",
         "overview": "Descripción General",
         "role": "Mi Rol",
         "technologies": "Tecnologías Utilizadas",
