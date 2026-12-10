@@ -31,6 +31,9 @@ if (galleryImages.length) {
 
     galleryImages.forEach((thumbnail) => {
         const item = thumbnail.closest('.project-gallery-item');
+        if (item && !item.querySelector('span') && !thumbnail.alt) {
+            thumbnail.alt = document.querySelector('.project-detail-hero h1').textContent;
+        }
         const trigger = document.createElement('button');
         trigger.type = 'button';
         trigger.setAttribute('aria-haspopup', 'dialog');

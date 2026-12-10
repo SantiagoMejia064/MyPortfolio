@@ -120,5 +120,31 @@
         "technologies": [],
         "image": "./assets/images/projects/protokol/cover.png",
         "href": "./projects/protokol.html"
+    },
+    {
+        "id": "colombia-en-movimiento",
+        "translationKey": "colombiaMovimientoPage",
+        "year": 2026,
+        "order": 6,
+        "categories": [
+            "vision"
+        ],
+        "technologies": [
+            "Python",
+            "PyTorch",
+            "Torchvision",
+            "YOLO11 Pose",
+            "MobileNetV2",
+            "MLP",
+            "OpenCV",
+            "Flask",
+            "JavaScript",
+            "HTML",
+            "CSS",
+            "Vercel",
+            "Render"
+        ],
+        "image": "./assets/images/projects/colombia-en-movimiento/interfaz-principal.png",
+        "href": "./projects/colombia-en-movimiento.html"
     }
 ]

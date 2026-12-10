@@ -2,6 +2,79 @@ main.project-detail {
     color: var(--text-primary);
 }
 
+.project-detail-vision .project-detail-hero-content {
+    min-width: 0;
+}
+
+.project-detail-vision .project-pill {
+    max-width: 100%;
+    overflow-wrap: anywhere;
+}
+
+.project-detail-vision .project-detail-hero h1 {
+    font-size: clamp(2.4rem, 5vw, 5rem);
+    overflow-wrap: anywhere;
+}
+
+.project-detail-vision .project-detail-hero h2 {
+    font-size: clamp(1.2rem, 2vw, 1.8rem);
+}
+
+.project-detail-vision .project-detail-inner > h2 {
+    font-size: clamp(1.8rem, 4vw, 3rem);
+    overflow-wrap: anywhere;
+}
+
+.project-detail-vision .project-detail-cover img {
+    aspect-ratio: auto;
+    max-height: 620px;
+    object-fit: contain;
+}
+
+.project-detail-vision .project-gallery-item img {
+    object-fit: contain;
+}
+
+.project-vision-actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 16px;
+}
+
+.project-vision-actions a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 0;
+}
+
+.project-detail-vision .project-vision-pipeline {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(220px, 100%), 1fr));
+    gap: 24px;
+    list-style: decimal;
+}
+
+.project-vision-pipeline li {
+    padding: 16px;
+    border: 1px solid var(--border);
+    border-radius: 15px;
+    background: var(--bg-surface);
+}
+
+.project-detail-vision .project-vision-pipeline li + li {
+    margin-top: 0;
+}
+
+.project-vision-limitations {
+    margin-top: 24px;
+}
+
+.project-detail-vision .project-detail a:not(.project-play-link):not(.project-nav-link) {
+    color: var(--primary-hover);
+}
+
 .project-detail-game .project-detail-cover img,
 .project-detail-game .project-gallery-item img {
     aspect-ratio: auto;
