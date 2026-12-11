@@ -68,6 +68,7 @@
     },
 
     "projectCommon": {
+        "pcPlatform": "For PC",
         "team": "Team",
         "playOnItch": "Play on itch.io",
         "technologiesPending": "Technologies awaiting confirmation.",
@@ -278,6 +279,8 @@
         "location": "Location: Cali, Colombia"
     },
     "caedoRegnumPage": {
+        "controllerSupport": "Supports PlayStation and Xbox controllers.",
+        "developmentNote": "The game continues to receive improvements and refinements.",
         "eyebrow": "Academic project — 3D Game Development",
         "role": "Gameplay Programmer",
         "status": "Build 1.0 generated",

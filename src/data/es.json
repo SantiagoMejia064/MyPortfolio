@@ -68,6 +68,7 @@
     },
 
     "projectCommon": {
+        "pcPlatform": "Para PC",
         "team": "Equipo",
         "playOnItch": "Jugar en itch.io",
         "technologiesPending": "Tecnologías pendientes de confirmar.",
@@ -278,6 +279,8 @@
         "location": "Ubicación: Cali, Colombia"
     },
     "caedoRegnumPage": {
+        "controllerSupport": "Compatible con mandos de PlayStation y Xbox.",
+        "developmentNote": "El juego sigue recibiendo mejoras y ajustes.",
         "eyebrow": "Proyecto académico — Desarrollo de Videojuegos 3D",
         "role": "Programador de gameplay",
         "status": "Build 1.0 generada",
